@@ -1,27 +1,27 @@
-# 关于我 / About Me
+# 关于 Sakura / About
 
-你好！我是 **夏叶** ，一个在数字世界中默默无闻的一片叶子。
+你好，这里是 **Sakura**。平时算是一个比较安静、稍微有点社恐的在校开发者，喜欢在自己的小角落里慢慢捣鼓点东西。
 
-## 🛠️ 关于本站
+## 平时在折腾什么
 
-这个网站使用 **Astro** 框架构建，采用了 [Firefly](https://github.com/CuteLeaf/Firefly) 模板，Firefly 是基于 [Fuwari](https://github.com/saicaca/fuwari) 的二次开发。
+- **常用技术栈**：后端主要写 **Java / Spring Boot / Spring Cloud** 配合 **MySQL / Flyway**（数据库结构版本迁移工具），前端主要用 **Vue 3 + TypeScript + Tailwind CSS**。
+- **AI 协作探索**：平时也很喜欢拉着各种 AI Agent 一起折腾新东西——从这个博客的全屏开屏、三语切换，到本地效率小工具，大部分代码实现其实主要靠 AI 协助跑通，Sakura 自己负责出想法、盯手感、挑毛病和验收（有时候也分不清到底是我在用 AI，还是被自己折腾的清单拖着走）。
+- **业余电波**：不写代码的时候喜欢看动画和听歌，尤其偏爱**轻百合**、**少女乐队**和**纯爱**类作品。
 
-**Firefly** 是一款基于 Astro 框架和 Fuwari 模板开发的清新美观且现代化个人博客主题模板，专为技术爱好者和内容创作者设计。该主题融合了现代 Web 技术栈，提供了丰富的功能模块和高度可定制的界面，让您能够轻松打造出专业且美观的个人博客网站。
+## 关于这个博客
 
+这个小站并没有从零开始手写前端壳子，而是站在很多现成的开源项目上搭起来的：
 
-**🖥️在线预览： [Firefly - Demo site](https://firefly.cuteleaf.cn/)**
+- **静态框架**：[withastro/astro](https://github.com/withastro/astro)
+- **博客主题**：[CuteLeaf/Firefly](https://github.com/CuteLeaf/Firefly)（基于 [saicaca/fuwari](https://github.com/saicaca/fuwari)）
+- **开屏动效上游**：[baier233/bocchi-template-1.21.5](https://github.com/baier233/bocchi-template-1.21.5)
 
-**📝Firefly使用文档： [https://docs-firefly.cuteleaf.cn](https://docs-firefly.cuteleaf.cn/)**
+## 小项目
 
-**⭐Firefly开源地址：[https://github.com/CuteLeaf/Firefly](https://github.com/CuteLeaf/Firefly)** 
+平时折腾出来的一些小仓库都放在 [项目页](/projects/)，其中进站时看到的开屏引擎对应的是下面这个仓库：
 
-**⭐Fuwari开源地址：[https://github.com/saicaca/fuwari](https://github.com/saicaca/fuwari)**
-
-::github{repo="CuteLeaf/Firefly"}
-
-::github{repo="saicaca/fuwari"}
+::github{repo="4678546/bocci-template"}
 
 ---
 
-*感谢你的来访！希望在这里能找到对你有用的内容！*
-
+*感谢路过这里，如果想交流代码或开源项目，欢迎来 [GitHub](https://github.com/4678546) 找我。*
