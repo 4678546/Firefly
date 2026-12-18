@@ -20,6 +20,24 @@ const DICTS: Record<BocchiLocale, Translation> = {
 	"ja-JP": ja,
 };
 
+const CUSTOM_I18N: Record<string, Record<BocchiLocale, string>> = {
+	musicCopyrightPrefix: {
+		"zh-CN": "背景音乐仅供交流试听，版权归原作者所有；如有侵权请联系",
+		en: "Background music is for non-commercial listening only. All rights belong to the original owners; for takedown requests contact",
+		"ja-JP": "BGMは交流・試聴目的のみで使用しており、著作権は原著作者に帰属します。権利侵害のご連絡は",
+	},
+	musicCopyrightSuffix: {
+		"zh-CN": "移除。",
+		en: "for prompt removal.",
+		"ja-JP": "までご連絡ください（速やかに削除いたします）。",
+	},
+	footerMusicNotice: {
+		"zh-CN": "本站背景音乐仅供交流试听，版权归原作者所有；如有侵权请联系",
+		en: "Background music is for listening only; rights belong to original owners. Takedown contact:",
+		"ja-JP": "当サイトのBGMの著作権は原著作者に帰属します。削除のご連絡：",
+	},
+};
+
 const ZH_TEXT_TO_KEY = (() => {
 	const map = new Map<string, I18nKey>();
 	for (const [rawKey, rawVal] of Object.entries(zh_CN)) {
@@ -173,6 +191,16 @@ export function applyBlogLocaleToDom(
 				if (nextStr && locale !== "zh-CN") {
 					el.setAttribute(attr, nextStr);
 				}
+			}
+		});
+
+		root.querySelectorAll<HTMLElement>("[data-bocchi-i18n]").forEach((el) => {
+			if (shouldSkipElement(el)) return;
+			const customKey = el.dataset.bocchiI18n;
+			if (!customKey) return;
+			const text = CUSTOM_I18N[customKey]?.[locale];
+			if (text && el.textContent !== text) {
+				el.textContent = text;
 			}
 		});
 	}
